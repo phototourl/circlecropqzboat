@@ -27,8 +27,9 @@ Copy `env.example` to `.env.local` (or set in Vercel):
 
 Check out our other tools:
 - [Photo to URL](https://phototourl.com) - Turn photos into shareable links
-- [Photo to Circle Crop](https://phototourl.com/circle-crop) - Personalized Discord stats
-- [qzboat](https://qzboat.com) - Professional AI SaaS Platform
+- [Photo to Circle Crop](https://phototourl.com/circle-crop) - Round the corners of images and photos
+- [Photo to Rounded Corners](https://phototourl.com/rounded-corners) - Rounded Corners Tool | Free Online Rounded Corner Tool
+- [Photo to Remove Background](https://phototourl.com/remove-background)  - Remove Background Tool | Free Online AI Background Remover
 
 ## License
 
