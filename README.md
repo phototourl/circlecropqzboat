@@ -27,8 +27,8 @@ Copy `env.example` to `.env.local` (or set in Vercel):
 
 Check out our other tools:
 - [Photo to URL](https://phototourl.com) - Turn photos into shareable links
-- [[Photo to Circle Crop](https://phototourl.com/circle-crop) - Personalized Discord stats
-- [qzboat](https://www.qzboat.com) - Professional AI SaaS Platform
+- [Photo to Circle Crop](https://phototourl.com/circle-crop) - Personalized Discord stats
+- [qzboat](https://qzboat.com) - Professional AI SaaS Platform
 
 ## License
 
