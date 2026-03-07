@@ -15,7 +15,7 @@ npm run dev
 
 Copy `env.example` to `.env.local` (or set in Vercel):
 - `NEXT_PUBLIC_GOOGLE_ANALYTICS_ID` - Google Analytics ID
-- `NEXT_PUBLIC_SITE_URL` - Site URL (e.g., https://circlecropimage.qzboat.com)
+- `NEXT_PUBLIC_SITE_URL` - Site URL (e.g., https://phototourl.com/circle-crop)
 - `R2_BUCKET`, `R2_ENDPOINT`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_PUBLIC_BASE_URL` (optional; if empty falls back to local)
 
 ## Deploy
@@ -27,7 +27,7 @@ Copy `env.example` to `.env.local` (or set in Vercel):
 
 Check out our other tools:
 - [Photo to URL](https://phototourl.com) - Turn photos into shareable links
-- [Discord Wrapped](https://discordwarpped.qzboat.com) - Personalized Discord stats
+- [[Photo to Circle Crop](https://phototourl.com/circle-crop) - Personalized Discord stats
 - [qzboat](https://www.qzboat.com) - Professional AI SaaS Platform
 
 ## License
